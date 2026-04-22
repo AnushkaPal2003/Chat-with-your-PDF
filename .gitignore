@@ -1,0 +1,6 @@
+.env
+venv/
+vector_store/
+chroma.sqlite3
+__pycache__/
+.ipynb_checkpoints/
